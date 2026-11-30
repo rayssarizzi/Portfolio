@@ -1,10 +1,12 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfólio - Rayssa Rizzi</title>
+    <meta name="description"
+        content="Portfólio acadêmico de Rayssa Pazeli Rizzi, estudante de Desenvolvimento de Software Multiplataforma na Fatec de São José dos Campos.">
     <link rel="stylesheet" href="portfolio.css">
     <link
         href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:wght@600;700&family=Poppins:wght@300;400;600&display=swap"
@@ -15,7 +17,7 @@
 
     <!-- MENU SUPERIOR -->
     <header>
-        <nav>
+        <nav aria-label="Seções do portfólio">
             <ul>
                 <li><a href="#sobre">Sobre Mim</a></li>
                 <li><a href="#projetos">Projetos</a></li>
@@ -26,93 +28,107 @@
         </nav>
     </header>
 
-    <section class="container">
+    <main class="container">
 
         <section id="sobre">
             <h1>RAYSSA PAZELI RIZZI</h1>
             <h2>Desenvolvedora de Software Multiplataforma</h2>
 
             <!-- BLOCO MAIOR SUPERIOR -->
-            <div class="bloco grande">
-                <p>Meu nome é Rayssa, sou estudante de Desenvolvimento de Software, porém uma desenvolvedora em início
-                    de
-                    carreira. Tenho interesse em criação e desenvolvimento web e busco constantemente aprender novas
-                    linguagens e ferramentas. Atualmente estou focada em aprimorar meus conhecimentos para seguir na
-                    profissão.</p>
+            <div class="bloco">
+                <p>Curso Desenvolvimento de Software Multiplataforma na Fatec de São José dos Campos. Quero aprofundar
+                    meus conhecimentos em desenvolvimento web e atuar na área de desenvolvimento de software, com
+                    interesse em front-end e prototipação de interfaces.</p>
             </div>
 
-            <div class="bloco grande">
-                <h3>Formação Profissional</h3>
-                <p>Fatec – Faculdade de Tecnologia de São José dos Campos (1° semestre)
-                    Desenvolvedor de Software Multiplataforma – carga horária: 2.640h</p>
+            <div class="bloco">
+                <h3>Formação acadêmica</h3>
+                <p>Desenvolvimento de Software Multiplataforma · Fatec de São José dos Campos (2025–2028, em
+                    andamento).<br>
+                    Ensino médio · E.E. Prof.ª Ilza Irma Moeller Coppio (2021–2023).</p>
 
             </div>
         </section>
 
-
         <!-- PROJETOS -->
         <section id="projetos">
             <div class="projetos">
-                <div class="bloco pequeno">
+                <div class="bloco projeto">
                     <img src="./img/koitech.jpg" alt="koitech">
                     <h3>Koitech</h3>
-                    <p>Projeto criado pela equipe da faculdade para atender os requisitos de um cliente real.
-                        Condiz com minha participação o desing do site, atuação de front-end. Além disso, também atuei
-                        no processo de tratamento de dados no Colab.
-                    </p>
-                    <a class="btn" href="https://github.com/koitech-API" target="_blank" rel="noopener noreferrer">Saiba
-                        Mais</a>
+                    <p>Projeto acadêmico de 2025 para analisar dados geográficos de São José dos Campos. O desafio foi
+                        coletar e organizar os dados para visualização. A equipe fez raspagem, tratamento de dados e
+                        geração de gráficos no Google Colab. Contribuí com o protótipo, o front-end e o tratamento de
+                        dados.</p>
+                    <a class="btn" href="https://github.com/koitech-API" target="_blank" rel="noopener noreferrer"
+                        aria-label="Saiba mais — Repositórios do projeto Koitech">Saiba Mais</a>
                 </div>
 
-
-                <div class="bloco pequeno">
+                <div class="bloco projeto">
                     <img src="./img/primeiro web.png" alt="primeiro web">
                     <h3>Primeiro Web</h3>
-                    <p>Primeira experiência desenvolvendo um site web, com tema voltado ao café. Atráves dessa, contei,
-                        brevemente, sobre a história do café, seu passado e sua importância.</p>
-                    <a class="btn" href="https://primeiro-web-one.vercel.app/" target="_blank"
-                        rel="noopener noreferrer">Saiba
-                        Mais</a>
+                    <p>Meu primeiro site, criado para apresentar a história do café e sua importância. Usei HTML e CSS
+                        para organizar o conteúdo e criar a interface. O resultado foi uma página publicada na Vercel.
+                    </p>
+                    <a class="btn" href="https://primeiro-web-one.vercel.app/" target="_blank" rel="noopener noreferrer"
+                        aria-label="Saiba mais — Demonstração do Primeiro Web">Saiba Mais</a>
                 </div>
 
-                <div class="bloco pequeno">
+                <div class="bloco projeto">
                     <img src="./img/koitechAero.png" alt="koitechAzul">
                     <h3>Koitech-Aero</h3>
-                    <p>Projeto 2° Semestre desenvolvido para a empresa Akaer. Atuei no Frontend, com aplicações de
-                        paginas de tags, solicitações de notas, rotas e restrições de usuarios. </p>
-                    <a class="btn" href="https://aerokoitech.vercel.app/" target="_blank"
-                        rel="noopener noreferrer">Saiba
-                        Mais</a>
+                    <p>Projeto acadêmico de 2026 para organizar documentos de normas da Akaer. A equipe prototipou e
+                        implementou a aplicação com JavaScript, TypeScript, Node.js, Prisma e Docker. No front-end,
+                        trabalhei nas páginas de tags e solicitações de notas, nas rotas e nas restrições de acesso por
+                        perfil.</p>
+                    <a class="btn" href="https://aerokoitech.vercel.app/" target="_blank" rel="noopener noreferrer"
+                        aria-label="Saiba mais — Demonstração do Koitech-Aero">Saiba Mais</a>
                 </div>
+
+                <div class="bloco projeto">
+                    <img src="./img/koitechAero.png" alt="koitechAzul">
+                    <h3>Koitech-Log</h3>
+                    <p>Projeto acadêmico do segundo semestre de 2026. Consiste em uma plataforma de conteúdo técnico de
+                        sistema de gamificação.
+                        Executei no papel de Scrum Master, na qual pude exercer na prática o sistema de processo do
+                        projeto e gestão da equipe.
+                    </p>
+                    <a class="btn" href="https://github.com/Koitech-Log/Koitech-Log-3DSM-Newelog" target="_blank"
+                        rel="noopener noreferrer" aria-label="Saiba mais — Repositório do Koitech-Log">Saiba Mais</a>
+                </div>
+
             </div>
         </section>
 
         <!-- BLOCO CERTIFICADOS -->
         <section id="certificados">
-            <div class="bloco grande">
-                <img src="./img/certificado escola de inovadores.png" alt="certificado escola de inovadores">
+            <div class="bloco">
+                <img src="./img/certificado escola de inovadores.png"
+                    alt="Escola de Inovadores, Inova CPS, 40 horas, 2025" width="842" height="596" loading="lazy">
             </div>
 
-            <div class="bloco grande">
-                <img src="./img/certificado scrum.png" alt="certificado scrum">
+            <div class="bloco">
+                <img src="./img/certificado scrum.png" alt="Introdução ao Scrum, FGV Online, 6 horas, 2025" width="806"
+                    height="523" loading="lazy">
             </div>
         </section>
 
         <!-- BLOCO EXPERIENCIAS -->
         <section id="experiencias">
-            <div class="experiencia">
+            <div class="habilidades">
 
-                <div class="bloco experiencia">
+                <div class="bloco">
                     <h3>LINGUAGENS</h3>
                     <div class="icon-group">
                         <img src="./img/html.png" alt="HTML">
                         <img src="./img/css.png" alt="CSS">
                         <img src="./img/python.png" alt="Python">
-                        <img src="./img/colab.png" alt="Google Colab">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript">
                     </div>
                 </div>
 
-                <div class="bloco experiencia">
+                <div class="bloco">
                     <h3>FERRAMENTAS</h3>
                     <div class="icon-group">
                         <img src="./img/git.png" alt="Git">
@@ -120,45 +136,48 @@
                         <img src="./img/vscode.png" alt="VS Code">
                         <img src="./img/figma.png" alt="Figma">
                         <img src="./img/mysql.png" alt="MySQL">
+                        <img src="./img/colab.png" alt="Google Colab">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/prisma/prisma-original.svg" alt="Prisma" title="Prisma">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" alt="Docker" title="Docker">
+                        <img src="https://img.icons8.com/color/96/microsoft-office-2019.png" alt="Pacote Office" title="Pacote Office">
+                        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/adobecreativecloud.svg" alt="Pacote Adobe" title="Pacote Adobe">
                     </div>
                 </div>
             </div>
-        </section>
 
-        <section id="experiencias">
-            <div class="bloco grande">
+            <div class="bloco">
                 <h3>SOFT SKILLS</h3>
                 <p>Criatividade</p>
                 <p>Organização</p>
                 <p>Adaptabilidade</p>
-                <p>Trabalho em Equipe</p>
+                <p>Trabalho em equipe</p>
+                <p>Gestão de tempo</p>
+            </div>
+
+            <div class="bloco">
+                <h3>Eventos e voluntariado</h3>
+                <p>Voluntária na maratona de programação da Fatec, com apoio à organização do evento.</p>
             </div>
 
         </section>
 
         <section id="curriculo">
-            <div class="curriculo">
-                <a class="btn" href="./img/Curriculo - Rayssa Rizzi.pdf">Ver Currículo</a>
-            </div>
+            <a class="btn" href="./img/Rayssa Pazeli Rizzi Curriculo.pdf">Ver Currículo</a>
         </section>
-
-
-
 
         <!-- ÍCONES -->
         <section id="contato">
             <div class="icones">
-                <a href="https://www.linkedin.com/in/rayssa-rizzi-b022ba34b" target="_blank">
-                    <img src="img/linkedin.png" alt="linkedin">
+                <a href="https://www.linkedin.com/in/rayssarizzi/" target="_blank" rel="noopener noreferrer">
+                    <img src="img/linkedin.png" alt="LinkedIn de Rayssa Rizzi">
                 </a>
-                <a href="https://github.com/rayssarizzi" target="_blank">
-                    <img src="img/github.png" alt="github">
+                <a href="https://github.com/rayssarizzi" target="_blank" rel="noopener noreferrer">
+                    <img src="img/github.png" alt="GitHub de Rayssa Rizzi">
                 </a>
             </div>
-
         </section>
-
-    </section>
+    </main>
 
 </body>
 

@@ -96,11 +96,11 @@ p {
 /* PROJETOS */
 .projetos {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
     gap: 25px;
 }
 
-.pequeno img {
+.projeto img {
     width: 100%;
     max-width: 220px;
     border-radius: 10px;
@@ -116,13 +116,6 @@ p {
 
 
 /* EXPERIÊNCIAS — LINGUAGENS / FERRAMENTAS */
-.experiencia {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 25px;
-    margin-top: 30px;
-}
-
 .icon-group {
     margin-top: 15px;
     display: flex;
