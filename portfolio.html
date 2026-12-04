@@ -15,6 +15,8 @@
 
 <body>
 
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
     <!-- MENU SUPERIOR -->
     <header>
         <nav aria-label="Seções do portfólio">
@@ -22,13 +24,13 @@
                 <li><a href="#sobre">Sobre Mim</a></li>
                 <li><a href="#projetos">Projetos</a></li>
                 <li><a href="#certificados">Certificações</a></li>
-                <li><a href="#experiencias">Experiências</a></li>
-                <li><a href="#contato">Contato</a></li>
+                <li><a href="#experiencias">Habilidades</a></li>
+                <li><a href="#contato">Contato e currículo</a></li>
             </ul>
         </nav>
     </header>
 
-    <main class="container">
+    <main class="container" id="conteudo">
 
         <section id="sobre">
             <h1>RAYSSA PAZELI RIZZI</h1>
@@ -36,9 +38,9 @@
 
             <!-- BLOCO MAIOR SUPERIOR -->
             <div class="bloco">
-                <p>Curso Desenvolvimento de Software Multiplataforma na Fatec de São José dos Campos. Quero aprofundar
-                    meus conhecimentos em desenvolvimento web e atuar na área de desenvolvimento de software, com
-                    interesse em front-end e prototipação de interfaces.</p>
+                <p>Estudo Desenvolvimento de Software Multiplataforma na Fatec de São José dos Campos, com interesse
+                    em front-end e prototipação de interfaces. Nos projetos acadêmicos, contribuí com desenvolvimento
+                    de telas, tratamento de dados e organização de sprints.</p>
             </div>
 
             <div class="bloco">
@@ -51,70 +53,66 @@
         </section>
 
         <!-- PROJETOS -->
-        <section id="projetos">
+        <section id="projetos" class="portfolio-section" aria-labelledby="titulo-projetos">
+            <h2 id="titulo-projetos">Projetos acadêmicos</h2>
             <div class="projetos">
                 <div class="bloco projeto">
-                    <img src="./img/koitech.jpg" alt="koitech">
+                    <img src="./img/koitech.jpg" alt="" loading="lazy">
                     <h3>Koitech</h3>
                     <p>Projeto acadêmico de 2025 para analisar dados geográficos de São José dos Campos. O desafio foi
                         coletar e organizar os dados para visualização. A equipe fez raspagem, tratamento de dados e
-                        geração de gráficos no Google Colab. Contribuí com o protótipo, o front-end e o tratamento de
-                        dados.</p>
+                        geração de gráficos no Google Colab.</p>
+                    <p><strong>Minha contribuição:</strong> prototipação, desenvolvimento front-end e tratamento de dados.</p>
                     <a class="btn" href="https://github.com/koitech-API" target="_blank" rel="noopener noreferrer"
                         aria-label="Saiba mais — Repositórios do projeto Koitech">Saiba Mais</a>
                 </div>
 
                 <div class="bloco projeto">
-                    <img src="./img/primeiro web.png" alt="primeiro web">
-                    <h3>Primeiro Web</h3>
-                    <p>Meu primeiro site, criado para apresentar a história do café e sua importância. Usei HTML e CSS
-                        para organizar o conteúdo e criar a interface. O resultado foi uma página publicada na Vercel.
-                    </p>
-                    <a class="btn" href="https://primeiro-web-one.vercel.app/" target="_blank" rel="noopener noreferrer"
-                        aria-label="Saiba mais — Demonstração do Primeiro Web">Saiba Mais</a>
-                </div>
-
-                <div class="bloco projeto">
-                    <img src="./img/koitechAero.png" alt="koitechAzul">
+                    <img src="./img/koitechAero.png" alt="" loading="lazy">
                     <h3>Koitech-Aero</h3>
                     <p>Projeto acadêmico de 2026 para organizar documentos de normas da Akaer. A equipe prototipou e
-                        implementou a aplicação com JavaScript, TypeScript, Node.js, Prisma e Docker. No front-end,
-                        trabalhei nas páginas de tags e solicitações de notas, nas rotas e nas restrições de acesso por
-                        perfil.</p>
-                    <a class="btn" href="https://aerokoitech.vercel.app/" target="_blank" rel="noopener noreferrer"
+                        implementou a aplicação com JavaScript, TypeScript, Node.js, Prisma e Docker.</p>
+                    <p><strong>Minha contribuição:</strong> páginas de tags e solicitações de notas, rotas e controle de acesso por perfil.</p>
+                    <a class="btn" href="https://github.com/KoiTech-Aero" target="_blank" rel="noopener noreferrer"
                         aria-label="Saiba mais — Demonstração do Koitech-Aero">Saiba Mais</a>
                 </div>
 
-                <div class="bloco projeto">
-                    <img src="./img/koitechAero.png" alt="koitechAzul">
+                <div class="bloco projeto" id="koitech-log">
+                    <img src="./img/320563456.png" alt="" loading="lazy">                    
                     <h3>Koitech-Log</h3>
-                    <p>Projeto acadêmico do segundo semestre de 2026. Consiste em uma plataforma de conteúdo técnico de
-                        sistema de gamificação.
-                        Executei no papel de Scrum Master, na qual pude exercer na prática o sistema de processo do
-                        projeto e gestão da equipe.
-                    </p>
+                    <p>Projeto acadêmico de 2026 para a NEWE Logística Integrada. O sistema reúne gestão de frota,
+                        importação de manifestos e acompanhamento do desempenho operacional.</p>
+                    <p><strong>Minha contribuição:</strong> atuei como Scrum Master na organização das sprints e
+                        no acompanhamento das entregas da equipe.</p>
                     <a class="btn" href="https://github.com/Koitech-Log/Koitech-Log-3DSM-Newelog" target="_blank"
                         rel="noopener noreferrer" aria-label="Saiba mais — Repositório do Koitech-Log">Saiba Mais</a>
+                    <a class="btn" href="koitech-log-competencias.html">Compet&ecirc;ncias</a>
                 </div>
 
             </div>
         </section>
 
         <!-- BLOCO CERTIFICADOS -->
-        <section id="certificados">
-            <div class="bloco">
-                <img src="./img/certificado escola de inovadores.png"
-                    alt="Escola de Inovadores, Inova CPS, 40 horas, 2025" width="842" height="596" loading="lazy">
-            </div>
+        <section id="certificados" class="portfolio-section" aria-labelledby="titulo-certificados">
+            <h2 id="titulo-certificados">Certificações</h2>
+            <div class="projetos">
+                <figure class="bloco">
+                    <figcaption>Escola de Inovadores · Inova CPS</figcaption>
+                    <img src="./img/certificado escola de inovadores.png"
+                        alt="Escola de Inovadores, Inova CPS, 40 horas, 2025" width="842" height="596" loading="lazy">
+                </figure>
 
-            <div class="bloco">
-                <img src="./img/certificado scrum.png" alt="Introdução ao Scrum, FGV Online, 6 horas, 2025" width="806"
-                    height="523" loading="lazy">
+                <figure class="bloco">
+                    <figcaption>Introdução ao Scrum · FGV Online</figcaption>
+                    <img src="./img/certificado scrum.png" alt="Introdução ao Scrum, FGV Online, 6 horas, 2025" width="806"
+                        height="523" loading="lazy">
+                </figure>
             </div>
         </section>
 
         <!-- BLOCO EXPERIENCIAS -->
-        <section id="experiencias">
+        <section id="experiencias" class="portfolio-section" aria-labelledby="titulo-experiencias">
+            <h2 id="titulo-experiencias">Habilidades e experiências</h2>
             <div class="habilidades">
 
                 <div class="bloco">
@@ -162,12 +160,10 @@
 
         </section>
 
-        <section id="curriculo">
-            <a class="btn" href="./img/Rayssa Pazeli Rizzi Curriculo.pdf">Ver Currículo</a>
-        </section>
-
         <!-- ÍCONES -->
-        <section id="contato">
+        <section id="contato" class="portfolio-section" aria-labelledby="titulo-contato">
+            <h2 id="titulo-contato">Contato e currículo</h2>
+            <a class="btn" id="curriculo" href="./img/Rayssa Pazeli Rizzi Curriculo.pdf">Ver currículo (PDF)</a>
             <div class="icones">
                 <a href="https://www.linkedin.com/in/rayssarizzi/" target="_blank" rel="noopener noreferrer">
                     <img src="img/linkedin.png" alt="LinkedIn de Rayssa Rizzi">

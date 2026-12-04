@@ -57,18 +57,18 @@ nav ul li:hover {
 h1 {
     font-family: "Libre Bodoni", serif;
     font-size: 45px;
-    color: #98886b;
+    color: #756649;
 }
 
 h2 {
     margin-top: 5px;
-    color: #98886b;
+    color: #756649;
     font-size: 25px;
     font-weight: 600;
 }
 
 h3 {
-    color: #98886b;
+    color: #756649;
     font-size: 22px;
     font-weight: 600;
 }
@@ -140,7 +140,7 @@ p {
 /* BOTÕES */
 .btn {
     display: inline-block;
-    background-color: #848474;
+    background-color: #6f705f;
     color: white;
     padding: 10px 50px;
     border-radius: 4px;
@@ -150,7 +150,7 @@ p {
 }
 
 .btn:hover {
-    background-color: #6f705f;
+    background-color: #5d5e50;
     transform: scale(1.05);
 }
 
@@ -184,10 +184,13 @@ p {
 /* Mobile grande */
 @media (max-width: 700px) {
     .container {
+        width: calc(100% - 24px);
+        margin: 24px auto;
         padding: 20px;
     }
     nav ul {
-        gap: 18px;
+        gap: 10px 18px;
+        padding-inline: 12px;
     }
 }
 
@@ -195,7 +198,90 @@ p {
 @media (max-width: 480px) {
     h1 { font-size: 30px; }
     h2 { font-size: 18px; }
+    .container {
+        padding: 16px;
+    }
+    .bloco {
+        padding: 16px;
+        margin-block: 16px;
+    }
+    .projetos {
+        gap: 0;
+    }
     .btn {
-        padding: 10px 35px;
+        padding: 10px 20px;
+        max-width: 100%;
+    }
+    .projeto .btn {
+        display: block;
+    }
+}
+
+.skip-link {
+    position: absolute;
+    z-index: 1;
+    top: 8px;
+    left: 8px;
+    padding: 10px 14px;
+    background: white;
+    color: #505050;
+    transform: translateY(calc(-100% - 8px));
+}
+
+.skip-link:focus {
+    transform: none;
+}
+
+a:focus-visible {
+    outline: 2px solid #756649;
+    outline-offset: 4px;
+}
+
+.portfolio-section {
+    margin-top: clamp(28px, 6vw, 56px);
+}
+
+.projeto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.projeto p {
+    text-align: left;
+}
+
+.projeto h3 + p,
+.projeto p + p,
+figcaption {
+    margin-bottom: 12px;
+}
+
+.projeto p:last-of-type {
+    margin-bottom: auto;
+}
+
+.btn {
+    text-decoration: none;
+}
+
+figcaption {
+    font-weight: 600;
+    color: #756649;
+}
+
+@media (max-width: 480px) {
+    .projeto .btn {
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .bloco, .btn, .icon-group img, .icones img {
+        transition: none;
     }
 }
