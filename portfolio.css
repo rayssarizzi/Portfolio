@@ -285,3 +285,33 @@ figcaption {
         transition: none;
     }
 }
+
+/* Página de competências do Koitech-Log */
+.competencias { background: #f7f4ed; }
+.competencias header { background: transparent; box-shadow: none; }
+.competencias nav, .ficha {
+    width: min(960px, calc(100% - 32px));
+    margin-inline: auto;
+}
+.competencias nav ul { justify-content: flex-start; padding: 0; }
+.competencias nav a { color: #545646; }
+.ficha { margin-bottom: 48px; }
+.abertura, .relatos, .tecnicas { padding: clamp(20px, 4vw, 44px); }
+.abertura { background: #474d41; border-radius: 16px 16px 0 0; }
+.abertura p { color: #f3f1e8; max-width: 56ch; }
+.abertura .contexto { font-size: .85rem; }
+.abertura h1 { color: #fffaf0; font-size: clamp(40px, 7vw, 72px); margin: 6px 0 10px; }
+.relatos { background: #fffefa; }
+.ficha h2 { font: 600 clamp(26px, 4vw, 34px) "Libre Bodoni", Georgia, serif; color: #494638; margin: 0 0 16px; }
+.relato { display: grid; grid-template-columns: minmax(145px, 1fr) 3fr; gap: 24px; padding-block: 20px; border-top: 1px solid #dedbd0; }
+.relato:last-child { padding-bottom: 0; }
+.relato h3, .tecnicas dt { font-size: 1rem; font-weight: 600; color: #514d40; }
+.relato p { max-width: 65ch; line-height: 1.7; }
+.tecnicas { background: #eae7dc; border-radius: 0 0 16px 16px; }
+.tecnicas dl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.tecnicas dd { margin-top: 5px; color: #504f46; line-height: 1.5; }
+@media (max-width: 650px) {
+    .relato, .tecnicas dl { grid-template-columns: 1fr; }
+    .relato { gap: 6px; }
+    .tecnicas dl { gap: 16px; }
+}
